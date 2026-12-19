@@ -19,24 +19,24 @@
   <line x1="18" y1="36" x2="402" y2="36" stroke="#e4e7f2" stroke-width="1"/>
   <rect x="18" y="49" width="384" height="8" rx="4" fill="#e4e7f2"/>
   <g clip-path="url(#bar-clip-light-en)">
-    <rect x="18.00" y="49" width="142.25" height="8" fill="#3760bf"/>
-    <rect x="159.65" y="49" width="135.94" height="8" fill="#9854f1"/>
-    <rect x="295.00" y="49" width="90.26" height="8" fill="#007197"/>
-    <rect x="384.66" y="49" width="13.94" height="8" fill="#587539"/>
+    <rect x="18.00" y="49" width="160.16" height="8" fill="#3760bf"/>
+    <rect x="177.56" y="49" width="125.78" height="8" fill="#9854f1"/>
+    <rect x="302.74" y="49" width="83.52" height="8" fill="#007197"/>
+    <rect x="385.66" y="49" width="12.94" height="8" fill="#587539"/>
     <rect x="398.00" y="49" width="4.00" height="8" fill="#8c6c3e"/>
   </g>
   <circle cx="22.5" cy="74" r="3.5" fill="#3760bf"/>
   <text x="35" y="78" class="label">Python</text>
-  <text x="402" y="78" text-anchor="end" class="value">37.8%</text>
+  <text x="402" y="78" text-anchor="end" class="value">42.5%</text>
   <circle cx="22.5" cy="96" r="3.5" fill="#9854f1"/>
   <text x="35" y="100" class="label">C++</text>
-  <text x="402" y="100" text-anchor="end" class="value">35.2%</text>
+  <text x="402" y="100" text-anchor="end" class="value">32.6%</text>
   <circle cx="22.5" cy="118" r="3.5" fill="#007197"/>
   <text x="35" y="122" class="label">Astro</text>
-  <text x="402" y="122" text-anchor="end" class="value">23.3%</text>
+  <text x="402" y="122" text-anchor="end" class="value">21.6%</text>
   <circle cx="22.5" cy="140" r="3.5" fill="#587539"/>
   <text x="35" y="144" class="label">CSS</text>
-  <text x="402" y="144" text-anchor="end" class="value">3.5%</text>
+  <text x="402" y="144" text-anchor="end" class="value">3.2%</text>
   <circle cx="22.5" cy="162" r="3.5" fill="#8c6c3e"/>
   <text x="35" y="166" class="label">JavaScript</text>
   <text x="402" y="166" text-anchor="end" class="value">&lt;0.1%</text>
