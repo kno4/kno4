@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="188" viewBox="0 0 420 188" role="img" aria-labelledby="title">
+  <title id="title">Top Languages — @kno4</title>
+  <defs>
+    <clipPath id="bar-clip-light-es">
+      <rect x="18" y="49" width="384" height="8" rx="4"/>
+    </clipPath>
+  </defs>
+  <style>
+    .prompt { font-family: 'JetBrainsMono Nerd Font', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 12.5px; font-weight: 700; fill: #587539; }
+    .heading { font-family: 'JetBrainsMono Nerd Font', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 12.5px; font-weight: 600; fill: #3760bf; }
+    .meta { font-family: 'JetBrainsMono Nerd Font', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 10.5px; font-weight: 400; fill: #6c78a6; }
+    .label { font-family: 'JetBrainsMono Nerd Font', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 12px; font-weight: 400; fill: #4c5577; }
+    .value { font-family: 'JetBrainsMono Nerd Font', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 12px; font-weight: 600; fill: #343b58; }
+  </style>
+  <rect x="0.5" y="0.5" width="419" height="187" rx="8" fill="#f7f8fc" stroke="#d5d9e8" stroke-width="1"/>
+  <text x="18" y="24" class="prompt">❯</text>
+  <text x="31" y="24" class="heading">~/lenguajes</text>
+  <text x="402" y="24" text-anchor="end" class="meta">repos públicos</text>
+  <line x1="18" y1="36" x2="402" y2="36" stroke="#e4e7f2" stroke-width="1"/>
+  <rect x="18" y="49" width="384" height="8" rx="4" fill="#e4e7f2"/>
+  <g clip-path="url(#bar-clip-light-es)">
+    <rect x="18.00" y="49" width="142.25" height="8" fill="#3760bf"/>
+    <rect x="159.65" y="49" width="135.94" height="8" fill="#9854f1"/>
+    <rect x="295.00" y="49" width="90.26" height="8" fill="#007197"/>
+    <rect x="384.66" y="49" width="13.94" height="8" fill="#587539"/>
+    <rect x="398.00" y="49" width="4.00" height="8" fill="#8c6c3e"/>
+  </g>
+  <circle cx="22.5" cy="74" r="3.5" fill="#3760bf"/>
+  <text x="35" y="78" class="label">Python</text>
+  <text x="402" y="78" text-anchor="end" class="value">37.8%</text>
+  <circle cx="22.5" cy="96" r="3.5" fill="#9854f1"/>
+  <text x="35" y="100" class="label">C++</text>
+  <text x="402" y="100" text-anchor="end" class="value">35.2%</text>
+  <circle cx="22.5" cy="118" r="3.5" fill="#007197"/>
+  <text x="35" y="122" class="label">Astro</text>
+  <text x="402" y="122" text-anchor="end" class="value">23.3%</text>
+  <circle cx="22.5" cy="140" r="3.5" fill="#587539"/>
+  <text x="35" y="144" class="label">CSS</text>
+  <text x="402" y="144" text-anchor="end" class="value">3.5%</text>
+  <circle cx="22.5" cy="162" r="3.5" fill="#8c6c3e"/>
+  <text x="35" y="166" class="label">JavaScript</text>
+  <text x="402" y="166" text-anchor="end" class="value">&lt;0.1%</text>
+</svg>

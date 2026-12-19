@@ -1,68 +1,53 @@
-<div align="center">
+<p align="right"><sub><code>EN</code> · <a href="./README.es.md">ES</a></sub></p>
 
-# Hey, I'm Enrique 👋
+# Enrique Cano
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=7B2FBE&center=true&vCenter=true&width=500&lines=Computer+Engineering+Student+%40+UNAM;Data+Analytics+%26+Dashboards;Python+%7C+SQL+%7C+Quarto+%7C+Power+BI" alt="Typing SVG" />
+I turn raw datasets into dashboards, visualizations, and clear stories — not just numbers on a screen. Computer Engineering student at **UNAM, FES Aragón** (7th semester), currently looking for a **Data Analytics internship**.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/enrique-cano-garcía-2a3012227)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:milokno@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-24283b?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iIzdhYTJmNyI%2BPHBhdGggZD0iTTIuNSAyQTEuNSAxLjUgMCAxIDAgMi41IDVhMS41IDEuNSAwIDAgMCAwLTN6TTEuMyA2LjJoMi40VjE0SDEuM1Y2LjJ6bTQgMGgyLjN2MS4xaC4xYy4zLS42IDEuMS0xLjMgMi4zLTEuMyAyLjUgMCAzIDEuNiAzIDMuOFYxNGgtMi40di0zLjdjMC0uOSAwLTItMS4yLTJzLTEuNCAxLTEuNCAyVjE0SDUuM1Y2LjJ6Ii8%2BPC9zdmc%2B)](https://www.linkedin.com/in/enrique-cano-garc%C3%ADa-2a3012227)
+[![Gmail](https://img.shields.io/badge/Gmail-24283b?style=flat-square&logo=gmail&logoColor=7aa2f7)](mailto:milokno@gmail.com)
 
-</div>
+```toml
+[profile]
+focus    = ["Data Analytics", "Dashboards"]
+learning = ["Power BI", "AWS"]
+status   = "Open to Data Analytics internships"
+setup    = "Arch Linux (Omarchy) · Hyprland"
+```
 
----
+### `~/stack`
 
-### 🧑‍💻 About me
+![Python](https://img.shields.io/badge/Python-24283b?style=flat-square&logo=python&logoColor=7aa2f7)
+![SQL](https://img.shields.io/badge/SQL-24283b?style=flat-square&logo=postgresql&logoColor=7aa2f7)
+![Power BI](https://img.shields.io/badge/Power_BI-24283b?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iIzdhYTJmNyI%2BPHJlY3QgeD0iMiIgeT0iOSIgd2lkdGg9IjMiIGhlaWdodD0iNSIgcng9Ii43Ii8%2BPHJlY3QgeD0iNi41IiB5PSI2IiB3aWR0aD0iMyIgaGVpZ2h0PSI4IiByeD0iLjciLz48cmVjdCB4PSIxMSIgeT0iMiIgd2lkdGg9IjMiIGhlaWdodD0iMTIiIHJ4PSIuNyIvPjwvc3ZnPg%3D%3D)
+![AWS](https://img.shields.io/badge/AWS-24283b?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iIzdhYTJmNyI%2BPHBhdGggZD0iTTQuNSAxM2g3LjNhMi43IDIuNyAwIDAgMCAuNC01LjRBNCA0IDAgMCAwIDQuNiA2YTMgMyAwIDAgMC0uMSA3eiIvPjwvc3ZnPg%3D%3D)
+![TypeScript](https://img.shields.io/badge/TypeScript-24283b?style=flat-square&logo=typescript&logoColor=7aa2f7)
+![Astro](https://img.shields.io/badge/Astro-24283b?style=flat-square&logo=astro&logoColor=7aa2f7)
+![Arch Linux](https://img.shields.io/badge/Arch_Linux-24283b?style=flat-square&logo=archlinux&logoColor=7aa2f7)
+![Hyprland](https://img.shields.io/badge/Hyprland-24283b?style=flat-square&logo=hyprland&logoColor=7aa2f7)
 
-I'm a Computer Engineering student at **UNAM, FES Aragón** (7th semester), currently hunting for a data analytics internship. I like turning raw datasets into things people actually understand — dashboards, visualizations, and clear stories, not just numbers on a screen.
+### `~/projects`
 
-Outside of coursework, I'm part of **Hello World UNAM** (our campus tech club) and I build stuff with **Equipo Typers** for hackathons. I run Manjaro + Hyprland and I'm the type of person who'll spend an evening debugging a rice instead of using the default setup.
+- **[Trabajar no es suficiente](https://github.com/HackODS/HackODS2026_typers)** — Dashboard analyzing gender wage gaps and labor poverty in Mexico using INEGI (ENOE) and CONEVAL (ITLP-IS) data, built with Quarto and Python (Plotly) for HackODS 2026.
+- **[Hello World UNAM Website](https://github.com/Hello-World-UNAM/helloworld-web)** — Campus tech club site built with Astro 5 on Vercel, featuring a server-rendered leaderboard backed by Google Sheets.
 
-- 🔭 Currently sharpening my **Power BI** and **AWS** skills
-- 📊 Into data storytelling with open data (INEGI, CONEVAL)
-- 🏆 Hackathon regular — HackODS, Compufest UNAM
-- 🌱 Always learning something new to add to the stack
+### `~/stats`
 
----
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-en-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-en-light.svg" />
+    <img alt="GitHub Stats" src="./assets/stats-en-dark.svg" width="49%" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/langs-en-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/langs-en-light.svg" />
+    <img alt="Top Languages" src="./assets/langs-en-dark.svg" width="49%" />
+  </picture>
+</p>
 
-### 🛠️ Tech Stack
+### `~/off-duty`
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![Quarto](https://img.shields.io/badge/Quarto-2C365E?style=flat-square&logo=quarto&logoColor=white)
-![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![Linux](https://img.shields.io/badge/Manjaro-35BF5C?style=flat-square&logo=manjaro&logoColor=white)
-![Hyprland](https://img.shields.io/badge/Hyprland-58E1FF?style=flat-square&logo=wayland&logoColor=black)
-
----
-
-### 🚀 Featured Projects
-
-**[Trabajar no es suficiente](https://github.com/HackODS/HackODS2026_typers)** — HackODS 2026
-Dashboard analyzing gender wage gaps and labor poverty in Mexico, built with Quarto + Python (Plotly), using INEGI (ENOE) and CONEVAL (ITLP-IS) data. Built as part of Equipo Typers.
-
-**[Hello World UNAM Website](https://github.com/Hello-World-UNAM/helloworld-web)**
-Club website built with Astro 5, deployed on Vercel, featuring a Google Sheets–backed leaderboard with a server-rendered ranking page.
-
----
-
-### 📈 GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=kno4&show_icons=true&theme=radical&hide_border=true&count_private=true" />
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=kno4&theme=radical&hide_border=true" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kno4&layout=compact&theme=radical&hide_border=true" />
-
-</div>
-
----
-
-<div align="center">
-
-📫 Reach me on [LinkedIn](https://www.linkedin.com/in/enrique-cano-garcía-2a3012227) or drop an [email](mailto:milokno@gmail.com)
-
-</div>
+- Building community with **Hello World UNAM** and shipping hackathon builds with **Equipo Typers** (HackODS, Compufest UNAM).
+- Tinkering with my Linux + Hyprland rice — usually debugging dotfiles instead of settling for defaults.
+- Unwinding with video games whenever I step away from datasets and terminals.
